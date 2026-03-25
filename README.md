@@ -101,5 +101,7 @@ Deploy model using Streamlit
 ## Priyanka Mittha
 
 GitHub: https://github.com/PriyankaMittha
+
 LinkedIn: https://www.linkedin.com/in/priyanka-mittha
+
 Email: mitthapriyanka16@gmail.com
